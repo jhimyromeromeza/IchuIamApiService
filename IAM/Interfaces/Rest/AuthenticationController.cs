@@ -16,7 +16,6 @@ public class AuthenticationController(
 {
     
     [HttpPost("sign-in")]
-    [AllowAnonymous]
     public async Task<IActionResult> SignIn([FromBody] SignInResource signInResource)
     {
         var signInCommand = SignInCommandFromResourceAssembler.ToCommandFromResource(signInResource);
@@ -36,7 +35,6 @@ public class AuthenticationController(
     }
 
     [HttpPost("sign-up")]
-    [AllowAnonymous]
     public async Task<IActionResult> SignUp([FromBody] SignUpResource resource)
     {
         if (resource.Email != resource.ConfirmEmail)
@@ -49,7 +47,6 @@ public class AuthenticationController(
     }
 
     [HttpGet("validate-session")]
-    [AllowAnonymous]
     public async Task<IActionResult> ValidateSession()
     {
         var user = await userCommandService.Handle();

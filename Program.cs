@@ -97,7 +97,7 @@ app.MapOpenApi();
 app.UseCors("AngularPolicy");
 
 app.UseHttpsRedirection();
-app.UseMiddleware<RequestAuthorizationMiddleware>();
+//app.UseMiddleware<RequestAuthorizationMiddleware>();
 app.MapControllers();
 
 app.Run();
