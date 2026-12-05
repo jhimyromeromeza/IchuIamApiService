@@ -79,9 +79,13 @@ builder.Services.AddCors(options =>
 var app = builder.Build();
 
 // Verify if the database exists and create it if it doesn't
-using var scope = app.Services.CreateScope();
-var context = scope.ServiceProvider.GetRequiredService<AppDbContext>();
-context.Database.EnsureCreated();
+using (var scope = app.Services.CreateScope())
+{
+    var context = scope.ServiceProvider
+        .GetRequiredService<AppDbContext>();
+
+    context.Database.Migrate();
+}
 
 // Swagger en todos los entornos
 app.UseSwagger();
