@@ -186,3 +186,4 @@ C:\Users\P65 CREATOR\Development\2520\1asi0730\IamServiceApi\IamServiceApi\obj\D
 C:\Users\P65 CREATOR\Development\2520\1asi0730\IamServiceApi\IamServiceApi\obj\Debug\net10.0\IamServiceApi.genruntimeconfig.cache
 C:\Users\P65 CREATOR\Development\2520\1asi0730\IamServiceApi\IamServiceApi\obj\Debug\net10.0\ref\IamServiceApi.dll
 C:\Users\P65 CREATOR\Development\2520\1asi0730\IamServiceApi\IamServiceApi\bin\Debug\net10.0\RabbitMQ.Client.dll
+C:\Users\P65 CREATOR\Development\2520\1asi0730\IamServiceApi\IamServiceApi\obj\Debug\net10.0\IamServiceApi.sourcelink.json
